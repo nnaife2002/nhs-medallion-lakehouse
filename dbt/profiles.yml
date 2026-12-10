@@ -1,0 +1,24 @@
+# dbt profiles.
+#
+# Default target `dev` runs locally against DuckDB, reading the silver
+# Parquet exports produced by the Spark pipeline (see README). Run dbt from
+# the dbt/ directory (or via `make dbt` / `python run_pipeline.py`) so the
+# relative source paths below resolve.
+#
+# Target `databricks` is a template for running the same models against the
+# silver Delta tables in a Databricks workspace (Unity Catalog). It needs
+# dbt-spark installed and DATABRICKS_HOST / DATABRICKS_TOKEN set.
+nhs_medallion_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: gold.duckdb
+      threads: 4
+    databricks:
+      type: spark
+      method: http
+      host: "{{ env_var('DATABRICKS_HOST') }}"
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      schema: gold
+      threads: 4

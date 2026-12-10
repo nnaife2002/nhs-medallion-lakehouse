@@ -1,0 +1,17 @@
+name: nhs_medallion_lakehouse
+version: 1.0.0
+config-version: 2
+profile: nhs_medallion_lakehouse
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  nhs_medallion_lakehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
