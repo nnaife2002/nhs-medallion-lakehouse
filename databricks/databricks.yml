@@ -1,0 +1,70 @@
+# Databricks Asset Bundles (DAB) configuration.
+#
+# Ports this project to a real Databricks workspace. Deploy with:
+#
+#   databricks bundle deploy --target dev
+#   databricks bundle run lakehouse_pipeline --target dev
+#
+# The job runs the same Python pipeline as `python run_pipeline.py`
+# (bronze -> silver, then dbt gold). Set the workspace host with:
+#
+#   databricks bundle deploy --target dev \
+#     --var warehouse_host=https://adb-<id>.azuredatabricks.net
+#
+# Note: the dbt_task step needs the dbt sources re-pointed at the Unity
+# Catalog silver tables before it will run in a workspace — locally the
+# sources read the Parquet exports. See docs/unity-catalog.md for the
+# one-line-per-source mapping.
+bundle:
+  name: nhs-medallion-lakehouse
+
+variables:
+  warehouse_host:
+    description: Databricks workspace URL, e.g. https://adb-1234567890123456.7.azuredatabricks.net
+  catalog:
+    description: Unity Catalog catalog for this project
+    default: nhs_analytics
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: ${var.warehouse_host}
+  prod:
+    workspace:
+      host: ${var.warehouse_host}
+
+resources:
+  jobs:
+    lakehouse_pipeline:
+      name: nhs-medallion-lakehouse
+      tags:
+        project: nhs-medallion-lakehouse
+        owner: ike-emodi
+      tasks:
+        - task_key: bronze_silver
+          description: Ingest GP appointments CSVs to bronze, clean to silver (Delta Lake)
+          spark_python_task:
+            python_file: ${workspace.file_path}/src/lakehouse/pipeline.py
+            source: WORKSPACE
+          job_cluster_key: lakehouse_cluster
+        - task_key: dbt_gold
+          description: Build gold marts and run dbt tests
+          depends_on:
+            - task_key: bronze_silver
+          dbt_task:
+            project_directory: ${workspace.file_path}/dbt
+            commands:
+              - dbt build
+          job_cluster_key: lakehouse_cluster
+      job_clusters:
+        - job_cluster_key: lakehouse_cluster
+          new_cluster:
+            spark_version: 14.3.x-scala2.12
+            node_type_id: Standard_DS3_v2
+            num_workers: 0
+            data_security_mode: SINGLE_USER
+            single_user_name: "{{workspace.current_user.userName}}"
+            custom_tags:
+              ResourceClass: SingleNode
