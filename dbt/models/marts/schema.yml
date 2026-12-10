@@ -1,0 +1,74 @@
+version: 2
+
+models:
+  - name: dim_practice
+    description: One row per GP practice with its NHS organisation hierarchy.
+    columns:
+      - name: practice_key
+        tests:
+          - unique
+          - not_null
+      - name: practice_code
+        tests:
+          - unique
+          - not_null
+      - name: region_name
+        tests:
+          - not_null
+
+  - name: fct_appointments
+    description: Appointment counts at the source grain, keyed to dim_practice.
+    columns:
+      - name: practice_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_practice')
+                field: practice_key
+      - name: appointment_month
+        tests:
+          - not_null
+      - name: count_of_appointments
+        tests:
+          - not_null
+      - name: hcp_type
+        tests:
+          - accepted_values:
+              values: ['GP', 'Other Practice staff', 'Unknown']
+      - name: appt_mode
+        tests:
+          - accepted_values:
+              values: ['Face-to-Face', 'Telephone', 'Video Conference/Online', 'Home Visit', 'Unknown']
+      - name: appt_status
+        tests:
+          - accepted_values:
+              values: ['Attended', 'DNA', 'Unknown']
+
+  - name: mart_monthly_icb
+    description: Monthly appointments by ICB with attendance and same-day rates.
+    columns:
+      - name: total_appointments
+        tests:
+          - not_null
+
+  - name: mart_mode_share
+    description: Share of appointments by contact mode per month and region.
+    columns:
+      - name: share_of_region_pct
+        tests:
+          - not_null
+
+  - name: mart_hcp_mix
+    description: Share of appointments by healthcare-professional type.
+    columns:
+      - name: share_of_region_pct
+        tests:
+          - not_null
+
+  - name: mart_attendance
+    description: Attendance by waiting-time band per month and region.
+    columns:
+      - name: dna_rate_pct
+        tests:
+          - not_null
