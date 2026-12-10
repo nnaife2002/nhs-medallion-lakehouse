@@ -1,0 +1,1001 @@
+practice_key,appointment_month,gp_code,hcp_type,appt_mode,national_category,time_between_book_and_appt,appt_status,count_of_appointments
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,13
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Home Visit,1 Day,Attended,6
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,2
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,2
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Home Visit,2 to 7 Days,Attended,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,17
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,4
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,159
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Home Visit,8 to 14 Days,Attended,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,3
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,24
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Home Visit,Same Day,Attended,5
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Planned Clinics,Same Day,Attended,186
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Video Conference/Online,Unplanned Clinical Activity,2 to 7 Days,Attended,3
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Video Conference/Online,Unplanned Clinical Activity,Same Day,Attended,71
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Video Conference/Online,Unplanned Clinical Activity,Unknown / Data Issue,Attended,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,19
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,More than 28 Days,DNA,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Unknown,Inconsistent Mapping,Same Day,DNA,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Video Conference/Online,Unplanned Clinical Activity,1 Day,DNA,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Home Visit,1 Day,Unknown,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,Planned Clinics,1 Day,Unknown,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,1
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,2
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,8
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Unknown,2
+329bc8aaffe4db40690ef95d4db297ea,2026-10-01,A81001,GP,Video Conference/Online,Unplanned Clinical Activity,2 to 7 Days,Unknown,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,7
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Non-contractual chargeable work,1 Day,Attended,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,16
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,6
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,6
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Social Prescribing Service,2 to 7 Days,Attended,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,9
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Non-contractual chargeable work,8 to 14 Days,Attended,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,6
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,9
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,297
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,168
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Social Prescribing Service,Same Day,Attended,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,1 Day,Attended,15
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,12
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,4
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,178
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,Clinical Triage,Same Day,Attended,37
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Video Conference/Online,Clinical Triage,1 Day,Attended,48
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Video Conference/Online,Clinical Triage,2 to 7 Days,Attended,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,32
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,DNA,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,Planned Clinics,8 to 14 Days,DNA,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,1 Day,DNA,3
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,2 to 7 Days,DNA,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,8 to 14 Days,DNA,6
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,Same Day,DNA,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Unknown,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,5
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,14
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,3
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Unknown,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,1 Day,Unknown,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,15 to 21 Days,Unknown,17
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,1
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,8 to 14 Days,Unknown,8
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Routine,More than 28 Days,Unknown,2
+d490e27378ff0fbc84cec67ceb312ee4,2026-10-01,A81002,GP,Telephone,General Consultation Acute,Same Day,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,12
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,15
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Attended,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,55
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,8
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,38
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,12
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Attended,3
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,6
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,30
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,Planned Clinics,Same Day,Attended,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,1 Day,Attended,18
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,1 Day,Attended,4
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,Clinical Triage,15 to 21 Days,Attended,2
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,15 to 21 Days,Attended,8
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,8
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,18
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,8 to 14 Days,Attended,6
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,Clinical Triage,Same Day,Attended,6
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,Same Day,Attended,201
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Video Conference/Online,Clinical Triage,Same Day,Attended,73
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,10
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,3
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,2 to 7 Days,DNA,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,More than 28 Days,DNA,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,15
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,6
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,7
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Unknown,4
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Face-to-Face,General Consultation Routine,Same Day,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,15 to 21 Days,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,2 to 7 Days,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,15
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,22 to 28 Days,Unknown,3
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Acute,8 to 14 Days,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,Clinical Triage,More than 28 Days,Unknown,1
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,More than 28 Days,Unknown,8
+1b3bbf7189666a1285f2601a0bfd1d1a,2026-10-01,A81004,GP,Telephone,General Consultation Routine,Same Day,Unknown,9
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,4
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,104
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Attended,1
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,22
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,2
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,6
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,4
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,3
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,Attended,1
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,2
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,5
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,244
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,71
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,Inconsistent Mapping,Same Day,Attended,3
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,18
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,12
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,Clinical Triage,8 to 14 Days,Attended,2
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,13
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,Planned Clinics,8 to 14 Days,Attended,3
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,Clinical Triage,More than 28 Days,Attended,1
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Telephone,Clinical Triage,Same Day,Attended,758
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Video Conference/Online,Care Related Encounter but does not fit into any other category,1 Day,Attended,6
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Video Conference/Online,Inconsistent Mapping,1 Day,Attended,7
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Video Conference/Online,General Consultation Routine,15 to 21 Days,Attended,2
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Video Conference/Online,Inconsistent Mapping,22 to 28 Days,Attended,2
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Video Conference/Online,General Consultation Routine,8 to 14 Days,Attended,1
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,7
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,More than 28 Days,DNA,1
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,3
+327bca42301b295e9acdeea558e28d0f,2026-10-01,A81005,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,1 Day,Attended,86
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,24
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,52
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Group Consultation and Group Education,1 Day,Attended,4
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,15 to 21 Days,Attended,19
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Attended,106
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Group Consultation and Group Education,2 to 7 Days,Attended,18
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,128
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,22 to 28 Days,Attended,2
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,69
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,8 to 14 Days,Attended,78
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,54
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Attended,137
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,5
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,177
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Care Related Encounter but does not fit into any other category,Same Day,Attended,7
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,Same Day,Attended,44
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,342
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Group Consultation and Group Education,Same Day,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Clinical Triage,1 Day,Attended,4
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Planned Clinics,2 to 7 Days,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Patient contact during Care Home Round,8 to 14 Days,Attended,5
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Clinical Triage,Same Day,Attended,15
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,General Consultation Routine,Same Day,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Inconsistent Mapping,Same Day,Attended,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Patient contact during Care Home Round,Same Day,Attended,37
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Planned Clinics,Same Day,Attended,3
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Video Conference/Online,Planned Clinics,8 to 14 Days,Attended,16
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Video Conference/Online,Planned Clinics,Same Day,Attended,35
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,1 Day,DNA,3
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,1 Day,DNA,2
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,15 to 21 Days,DNA,2
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,12
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,DNA,22
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,5
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Group Consultation and Group Education,2 to 7 Days,DNA,4
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,DNA,9
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,DNA,6
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Group Consultation and Group Education,8 to 14 Days,DNA,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,DNA,15
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,Same Day,DNA,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Video Conference/Online,Planned Clinics,Same Day,DNA,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,15 to 21 Days,Unknown,6
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Unknown,5
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,11
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Unknown,3
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Unknown,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Unknown,3
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,General Consultation Acute,1 Day,Unknown,7
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Patient contact during Care Home Round,1 Day,Unknown,1
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Telephone,Clinical Triage,2 to 7 Days,Unknown,2
+acb3cdd4a64c34c5684b2e661ebef0d0,2026-10-01,A81006,GP,Video Conference/Online,Planned Clinics,2 to 7 Days,Unknown,6
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,1
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,158
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,Care Home Needs Assessment & Personalised Care and Support Planning,8 to 14 Days,Attended,1
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,187
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,Clinical Triage,Same Day,Attended,210
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,421
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,633
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,Clinical Triage,Unknown / Data Issue,Attended,2
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,Service provided by organisation external to the practice,1 Day,Attended,4
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,3
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,5
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Routine,More than 28 Days,Attended,2
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Acute,Same Day,Attended,27
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,2
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,25
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,DNA,1
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,16
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,7
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,24
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,More than 28 Days,DNA,1
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,6
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,8
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Routine,8 to 14 Days,DNA,2
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,9
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,Clinical Triage,22 to 28 Days,Unknown,1
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,19
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Face-to-Face,General Consultation Routine,Same Day,Unknown,31
+324bfacfa7807025665871f2e90d11ef,2026-10-01,A81007,GP,Telephone,General Consultation Acute,2 to 7 Days,Unknown,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,Inconsistent Mapping,1 Day,Attended,6
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,54
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,6
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,39
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,5
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,204
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Acute,1 Day,Attended,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,1 Day,Attended,15
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,15
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,2
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Acute,Same Day,Attended,13
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,Same Day,Attended,92
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,Inconsistent Mapping,Same Day,Attended,3
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Acute,1 Day,DNA,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,Inconsistent Mapping,1 Day,DNA,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,2
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,Inconsistent Mapping,Same Day,DNA,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,15 to 21 Days,DNA,2
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,1
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,12
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,Inconsistent Mapping,2 to 7 Days,Unknown,5
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Acute,Same Day,Unknown,3
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Telephone,General Consultation Routine,Same Day,Unknown,12
+fe43d84a032edc8caf834138f39b1df2,2026-10-01,A81009,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Planned Clinics,1 Day,Attended,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,12
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,54
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,124
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Attended,9
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Attended,6
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,1196
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,Same Day,Attended,41
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Home Visit,Home Visit,2 to 7 Days,Attended,7
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Planned Clinics,15 to 21 Days,Attended,18
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,51
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Planned Clinics,22 to 28 Days,Attended,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,40
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Planned Clinics,8 to 14 Days,Attended,88
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Clinical Triage,Same Day,Attended,4
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,General Consultation Routine,Same Day,Attended,19
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Planned Clinics,Same Day,Attended,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Unknown,Inconsistent Mapping,Same Day,Attended,12
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Video Conference/Online,Inconsistent Mapping,1 Day,Attended,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Video Conference/Online,General Consultation Acute,2 to 7 Days,Attended,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Video Conference/Online,General Consultation Acute,Same Day,Attended,265
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,DNA,4
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Unknown,3
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Unknown,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Unknown,2
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Face-to-Face,Inconsistent Mapping,Same Day,Unknown,1
+534bce7b3c2d96fc71bf6d4f1af64a17,2026-10-01,A81011,GP,Telephone,Planned Clinics,8 to 14 Days,Unknown,8
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Inconsistent Mapping,1 Day,Attended,1
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,27
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Attended,3
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,351
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,10
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,119
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Attended,4
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,404
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Home Visit,Same Day,Attended,4
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,1
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Telephone,Inconsistent Mapping,1 Day,Attended,3
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Telephone,General Consultation Routine,Same Day,Attended,4
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,2
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,2
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,1
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,24
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Acute,1 Day,Unknown,1
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,5
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,7
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,6
+be9bd03548b1912dfdd0b79b8b941fd4,2026-10-01,A81012,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Unknown,2
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,26
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,3
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,9
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,152
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,16
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Attended,346
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,18
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Attended,3
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,30
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,24
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,364
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,Same Day,Attended,20
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,Planned Clinics,1 Day,Attended,5
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,18
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,More than 28 Days,Attended,2
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,Same Day,Attended,31
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,3
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,1
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,DNA,2
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,22 to 28 Days,DNA,19
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,DNA,1
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,4
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Unknown,9
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,2
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Face-to-Face,Planned Clinics,More than 28 Days,Unknown,2
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,1
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,22 to 28 Days,Unknown,3
+e7e117833a096170f970f00d6d5439c1,2026-10-01,A81013,GP,Telephone,General Consultation Routine,Same Day,Unknown,1
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,1
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,9
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Patient contact during Care Home Round,1 Day,Attended,3
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Walk-in,1 Day,Attended,7
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,2
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Patient contact during Care Home Round,2 to 7 Days,Attended,18
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Walk-in,2 to 7 Days,Attended,7
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,7
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,17
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,18
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Patient contact during Care Home Round,Same Day,Attended,6
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,Walk-in,Same Day,Attended,107
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,1 Day,Attended,2
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,30
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,17
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Acute,Same Day,Attended,4
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,Same Day,Attended,2
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,Home Visit,Same Day,Attended,2
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,Walk-in,Same Day,Attended,11
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,1
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,15
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Face-to-Face,General Consultation Routine,More than 28 Days,DNA,3
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,22 to 28 Days,DNA,1
+a2fc113fcd3ae0b0772e13e77fb42726,2026-10-01,A81014,GP,Telephone,General Consultation Routine,More than 28 Days,DNA,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Attended,25
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Attended,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,41
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,41
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,Attended,4
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Group Consultation and Group Education,22 to 28 Days,Attended,5
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,49
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,551
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,1 Day,Attended,11
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Routine,1 Day,Attended,11
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,Group Consultation and Group Education,1 Day,Attended,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,15 to 21 Days,Attended,9
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,Group Consultation and Group Education,2 to 7 Days,Attended,13
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,22 to 28 Days,Attended,6
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,4
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,Group Consultation and Group Education,22 to 28 Days,Attended,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,8 to 14 Days,Attended,12
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,Group Consultation and Group Education,More than 28 Days,Attended,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,1 Day,Attended,4
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,15 to 21 Days,Attended,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,2 to 7 Days,Attended,9
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,Same Day,Attended,614
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,5
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Group Consultation and Group Education,8 to 14 Days,DNA,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,DNA,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Group Consultation and Group Education,More than 28 Days,DNA,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,Same Day,DNA,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Unknown,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Unknown,5
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Group Consultation and Group Education,22 to 28 Days,Unknown,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Unknown,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Unknown,12
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Unknown,13
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Group Consultation and Group Education,More than 28 Days,Unknown,6
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Unknown,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinics,More than 28 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,General Consultation Acute,Same Day,Unknown,6
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Unknown,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,More than 28 Days,Unknown,3
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Routine,More than 28 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,Group Consultation and Group Education,More than 28 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Telephone,General Consultation Acute,Same Day,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Unknown,Group Consultation and Group Education,2 to 7 Days,Unknown,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Unknown,Inconsistent Mapping,2 to 7 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Unknown,Group Consultation and Group Education,8 to 14 Days,Unknown,1
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Unknown,Group Consultation and Group Education,More than 28 Days,Unknown,2
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,Same Day,Unknown,7
+841c462dd2aa133a630c2c6b03361cf7,2026-10-01,A81016,GP,Video Conference/Online,General Consultation Acute,Unknown / Data Issue,Unknown,4
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,211
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,1 Day,Attended,198
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,963
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Inconsistent Mapping,Same Day,Attended,74
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,Same Day,Attended,253
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,Unknown / Data Issue,Attended,1
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,1
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,7
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,1 Day,DNA,9
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,1
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,Same Day,DNA,2
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Unknown,1
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,11
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Unknown,1
+dde2291455d45d4cc8d8873d30005783,2026-10-01,A81017,GP,Telephone,General Consultation Routine,Same Day,Unknown,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Clinical Triage,1 Day,Attended,8
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,9
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Patient contact during Care Home Round,1 Day,Attended,7
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,44
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Home Visit,15 to 21 Days,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Unplanned Clinical Activity,15 to 21 Days,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Attended,2
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Home Visit,2 to 7 Days,Attended,9
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Unplanned Clinical Activity,2 to 7 Days,Attended,6
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Attended,18
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Unplanned Clinical Activity,8 to 14 Days,Attended,5
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,558
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,9
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Home Visit,Same Day,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Patient contact during Care Home Round,Same Day,Attended,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Telephone,General Consultation Acute,1 Day,Attended,14
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,4
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,3
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Video Conference/Online,General Consultation Routine,1 Day,Attended,36
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Video Conference/Online,General Consultation Routine,Unknown / Data Issue,Attended,3
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,2
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,2
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,DNA,3
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,DNA,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,DNA,4
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,8
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Unplanned Clinical Activity,Same Day,DNA,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Telephone,General Consultation Acute,8 to 14 Days,DNA,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Video Conference/Online,Clinical Triage,Same Day,DNA,2
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,5
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Home Visit,8 to 14 Days,Unknown,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Unknown,1
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Face-to-Face,Clinical Triage,Same Day,Unknown,38
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Unknown,Inconsistent Mapping,2 to 7 Days,Unknown,2
+434dcd689b9b9193cf23396d9b559f07,2026-10-01,A81018,GP,Unknown,Inconsistent Mapping,More than 28 Days,Unknown,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Non-contractual chargeable work,1 Day,Attended,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,131
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,156
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Non-contractual chargeable work,2 to 7 Days,Attended,6
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Non-contractual chargeable work,22 to 28 Days,Attended,4
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,5
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Attended,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,365
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,224
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,723
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,63
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinics,Same Day,Attended,37
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,Clinical Triage,1 Day,Attended,21
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,1 Day,Attended,4
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,18
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,Clinical Triage,8 to 14 Days,Attended,10
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,16
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,Same Day,Attended,20
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,5
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,24
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,DNA,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,12
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,DNA,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,27
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,Clinical Triage,Same Day,DNA,5
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,1 Day,Unknown,3
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,9
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,Unknown,3
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,3
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,16
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,15 to 21 Days,Unknown,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,Clinical Triage,2 to 7 Days,Unknown,1
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,General Consultation Routine,8 to 14 Days,Unknown,3
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Telephone,Clinical Triage,Same Day,Unknown,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Unknown,Inconsistent Mapping,15 to 21 Days,Unknown,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,2
+6187dbbc4e68ce5bbfddda2a28a36639,2026-10-01,A81019,GP,Unknown,Inconsistent Mapping,More than 28 Days,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Patient contact during Care Home Round,1 Day,Attended,9
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,14
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,73
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,Attended,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,68
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Patient contact during Care Home Round,2 to 7 Days,Attended,18
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,8
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,8
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,368
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Home Visit,Home Visit,8 to 14 Days,Attended,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Home Visit,Home Visit,Same Day,Attended,21
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,15 to 21 Days,Attended,12
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,24
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,50
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,More than 28 Days,Attended,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,Same Day,Attended,89
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Unknown,Inconsistent Mapping,Same Day,Attended,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Clinical Triage,2 to 7 Days,DNA,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,DNA,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,DNA,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,DNA,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Routine,15 to 21 Days,DNA,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Routine,22 to 28 Days,DNA,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,8 to 14 Days,DNA,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Routine,8 to 14 Days,DNA,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Unknown,4
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,2
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,10
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Acute,Same Day,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Face-to-Face,General Consultation Routine,Same Day,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Telephone,General Consultation Acute,2 to 7 Days,Unknown,1
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Unknown,Inconsistent Mapping,1 Day,Unknown,4
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Unknown,Inconsistent Mapping,2 to 7 Days,Unknown,3
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,7
+b9ca25f86fec3df744e89159da4e9794,2026-10-01,A81020,GP,Video Conference/Online,Inconsistent Mapping,2 to 7 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,90
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,8
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,1 Day,Attended,3
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Unmapped,1 Day,Attended,32
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Attended,102
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,204
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,7
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,4
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Attended,4
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Unmapped,22 to 28 Days,Attended,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Clinical Triage,8 to 14 Days,Attended,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Attended,6
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,105
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,34
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,1453
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,3
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,General Consultation Routine,1 Day,Attended,7
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,1 Day,Attended,19
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,8
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Inconsistent Mapping,15 to 21 Days,Attended,19
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Planned Clinics,15 to 21 Days,Attended,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,15 to 21 Days,Attended,13
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Inconsistent Mapping,2 to 7 Days,Attended,130
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Planned Clinics,2 to 7 Days,Attended,7
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Inconsistent Mapping,22 to 28 Days,Attended,6
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Inconsistent Mapping,8 to 14 Days,Attended,79
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Planned Clinics,8 to 14 Days,Attended,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,8 to 14 Days,Attended,31
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Planned Clinics,Same Day,Attended,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,Same Day,Attended,4
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Video Conference/Online,Clinical Triage,Same Day,Attended,134
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,DNA,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,15 to 21 Days,DNA,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Clinical Triage,2 to 7 Days,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,12
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,DNA,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,DNA,5
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Clinical Triage,8 to 14 Days,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,DNA,10
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Unmapped,8 to 14 Days,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Inconsistent Mapping,Same Day,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Unmapped,Same Day,DNA,9
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Video Conference/Online,Inconsistent Mapping,2 to 7 Days,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Video Conference/Online,Inconsistent Mapping,Same Day,DNA,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,1 Day,Unknown,3
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Unknown,3
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Unknown,5
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,3
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Unknown,5
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,2 to 7 Days,Unknown,4
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Inconsistent Mapping,8 to 14 Days,Unknown,1
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Telephone,Structured Medication Review,8 to 14 Days,Unknown,2
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,7
+31485d0effa1154260a0c70b31687ca8,2026-10-01,A81021,GP,Unknown,Unmapped,8 to 14 Days,Unknown,3
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Attended,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Attended,14
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Attended,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,69
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,2
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,Attended,20
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Attended,3
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,132
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,654
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Home Visit,Same Day,Attended,41
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,1 Day,Attended,27
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,65
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,56
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,6
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,347
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,More than 28 Days,Attended,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Video Conference/Online,Clinical Triage,2 to 7 Days,Attended,36
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,3
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,DNA,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,8
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Face-to-Face,Home Visit,Same Day,DNA,2
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,1 Day,DNA,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,15 to 21 Days,DNA,4
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,Same Day,DNA,9
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,15 to 21 Days,Unknown,1
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Routine,8 to 14 Days,Unknown,12
+c7c256178d90d6b44144241571f05254,2026-10-01,A81022,GP,Telephone,General Consultation Acute,Same Day,Unknown,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,29
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,13
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Attended,4
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,4
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,38
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Non-contractual chargeable work,2 to 7 Days,Attended,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,8
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,Attended,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,9
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Inconsistent Mapping,More than 28 Days,Attended,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,465
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,3
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Home Visit,Home Visit,1 Day,Attended,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Home Visit,Home Visit,2 to 7 Days,Attended,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,15 to 21 Days,Attended,6
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,15 to 21 Days,Attended,108
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,2 to 7 Days,Attended,12
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,22 to 28 Days,Attended,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,22 to 28 Days,Attended,19
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,8 to 14 Days,Attended,4
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,More than 28 Days,Attended,3
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,Same Day,Attended,28
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,Same Day,Attended,403
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Routine,Same Day,Attended,14
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,1 Day,DNA,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,DNA,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinics,8 to 14 Days,DNA,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,2 to 7 Days,DNA,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,1 Day,Unknown,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Unknown,8
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,Unknown,5
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Non-contractual chargeable work,22 to 28 Days,Unknown,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Unknown,3
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,22
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Unknown,3
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,General Consultation Acute,More than 28 Days,Unknown,18
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Face-to-Face,Non-contractual chargeable work,More than 28 Days,Unknown,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Home Visit,Home Visit,8 to 14 Days,Unknown,2
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,1 Day,Unknown,3
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,15 to 21 Days,Unknown,7
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,5
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,22 to 28 Days,Unknown,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Acute,22 to 28 Days,Unknown,23
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,Clinical Triage,8 to 14 Days,Unknown,7
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Telephone,General Consultation Routine,8 to 14 Days,Unknown,5
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Unknown,Inconsistent Mapping,15 to 21 Days,Unknown,1
+09eef92bb90fd3bb5a9fffcdb0a73292,2026-10-01,A81023,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,1 Day,Attended,3
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,5
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Attended,3
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,26
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Clinical Triage,8 to 14 Days,Attended,2
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,16
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Home Visit,Planned Clinics,8 to 14 Days,Attended,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,Care Related Encounter but does not fit into any other category,1 Day,Attended,3
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,General Consultation Routine,1 Day,Attended,7
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,Inconsistent Mapping,1 Day,Attended,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,21
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,Planned Clinics,15 to 21 Days,Attended,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,28
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,General Consultation Acute,2 to 7 Days,Attended,13
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,Non-contractual chargeable work,2 to 7 Days,Attended,2
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,General Consultation Acute,8 to 14 Days,Attended,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,Planned Clinics,8 to 14 Days,Attended,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,6
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,Planned Clinics,2 to 7 Days,DNA,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Unknown,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Care Home Needs Assessment & Personalised Care and Support Planning,8 to 14 Days,Unknown,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Unknown,2
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Home Visit,Planned Clinics,1 Day,Unknown,3
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,Care Related Encounter but does not fit into any other category,2 to 7 Days,Unknown,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Telephone,Planned Clinics,Same Day,Unknown,1
+12f4957be68d5edf68730756bcb83679,2026-10-01,A81025,GP,Video Conference/Online,General Consultation Acute,2 to 7 Days,Unknown,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Inconsistent Mapping,1 Day,Attended,2
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,1 Day,Attended,4
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,1 Day,Attended,49
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Attended,4
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,12
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,4
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,371
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,250
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Inconsistent Mapping,Same Day,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,Same Day,Attended,16
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,1 Day,Attended,9
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Unplanned Clinical Activity,1 Day,Attended,17
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,15 to 21 Days,Attended,57
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,2 to 7 Days,Attended,62
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Unplanned Clinical Activity,2 to 7 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,General Consultation Acute,22 to 28 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,22 to 28 Days,Attended,28
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,General Consultation Acute,Same Day,Attended,270
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,Same Day,Attended,3
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,Clinical Triage,1 Day,Attended,13
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,General Consultation Acute,1 Day,Attended,6
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,Clinical Triage,15 to 21 Days,Attended,3
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,General Consultation Acute,15 to 21 Days,Attended,2
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,Clinical Triage,2 to 7 Days,Attended,12
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,Clinical Triage,8 to 14 Days,Attended,4
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,General Consultation Acute,8 to 14 Days,Attended,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,1 Day,DNA,3
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,DNA,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,33
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,8 to 14 Days,DNA,28
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,More than 28 Days,DNA,7
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,5
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,Planned Clinics,22 to 28 Days,DNA,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,Clinical Triage,1 Day,DNA,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Unknown,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Unknown,7
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Unknown,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Unknown,8
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Unknown,4
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Face-to-Face,Planned Clinics,More than 28 Days,Unknown,5
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,General Consultation Acute,15 to 21 Days,Unknown,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,General Consultation Acute,8 to 14 Days,Unknown,2
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Telephone,General Consultation Acute,More than 28 Days,Unknown,1
+c65842cead94dea8190dc4e29a15d9e2,2026-10-01,A81026,GP,Video Conference/Online,General Consultation Acute,2 to 7 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,14
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,15 to 21 Days,Attended,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,41
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,Attended,5
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Attended,3
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Attended,17
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Inconsistent Mapping,More than 28 Days,Attended,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,719
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,66
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Home Visit,Home Visit,2 to 7 Days,Attended,5
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Home Visit,Home Visit,8 to 14 Days,Attended,5
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Telephone,General Consultation Acute,1 Day,Attended,3
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Telephone,Planned Clinics,8 to 14 Days,Attended,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Telephone,General Consultation Acute,Same Day,Attended,31
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Attended,4
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,1 Day,Attended,108
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Clinical Triage,15 to 21 Days,Attended,4
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,15 to 21 Days,Attended,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,2 to 7 Days,Attended,115
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,22 to 28 Days,Attended,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Clinical Triage,8 to 14 Days,Attended,6
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,8 to 14 Days,Attended,18
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Clinical Triage,Same Day,Attended,1611
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,Same Day,Attended,96
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,5
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,DNA,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Routine,1 Day,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,4
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,3
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Unknown,12
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinical Procedure,More than 28 Days,Unknown,5
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,General Consultation Acute,Same Day,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Face-to-Face,Planned Clinics,Same Day,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Home Visit,Home Visit,Same Day,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,1 Day,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Clinical Triage,15 to 21 Days,Unknown,2
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Clinical Triage,2 to 7 Days,Unknown,1
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,2 to 7 Days,Unknown,9
+66060c3acd6ba9f9a1b7067c34f671e0,2026-10-01,A81027,GP,Video Conference/Online,Inconsistent Mapping,More than 28 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Clinical Triage,1 Day,Attended,6
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,10
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,55
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,1 Day,Attended,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Attended,3
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,2
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Clinical Triage,8 to 14 Days,Attended,3
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,2
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Acute,Same Day,Attended,320
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Inconsistent Mapping,1 Day,Attended,4
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,15 to 21 Days,Attended,3
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,37
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,22 to 28 Days,Attended,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,8 to 14 Days,Attended,13
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,General Consultation Acute,Same Day,Attended,207
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,6
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,30
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,2 to 7 Days,DNA,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,DNA,3
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,5
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,8 to 14 Days,DNA,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Acute,1 Day,Unknown,3
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,1 Day,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,7
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,1 Day,Unknown,2
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,General Consultation Acute,1 Day,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,2 to 7 Days,Unknown,11
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,General Consultation Acute,2 to 7 Days,Unknown,5
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,22 to 28 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,Clinical Triage,8 to 14 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Telephone,General Consultation Acute,8 to 14 Days,Unknown,1
+129618222d9ebb5af8561854fd57d24c,2026-10-01,A81029,GP,Unknown,Inconsistent Mapping,2 to 7 Days,Unknown,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,24
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Home Visit,1 Day,Attended,29
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,5
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,241
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Attended,19
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,144
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Home Visit,2 to 7 Days,Attended,23
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,36
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,3
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Home Visit,8 to 14 Days,Attended,6
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,48
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,Same Day,Attended,27
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,1 Day,Attended,31
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,27
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,8 to 14 Days,Attended,89
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,More than 28 Days,Attended,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Acute,Same Day,Attended,118
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Video Conference/Online,Clinical Triage,Same Day,Attended,523
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,7
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,27
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,8
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,15 to 21 Days,DNA,4
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,More than 28 Days,DNA,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Acute,Same Day,DNA,4
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Video Conference/Online,Clinical Triage,Same Day,DNA,6
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Acute,1 Day,Unknown,4
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Home Visit,1 Day,Unknown,1
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,Home Visit,2 to 7 Days,Unknown,1
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Unknown,8
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Unknown,4
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,13
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Telephone,General Consultation Routine,22 to 28 Days,Unknown,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Unknown,Inconsistent Mapping,2 to 7 Days,Unknown,1
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Unknown,Inconsistent Mapping,8 to 14 Days,Unknown,2
+4b3a0dbc16933c43ba6d2e53763f200f,2026-10-01,A81030,GP,Video Conference/Online,Clinical Triage,22 to 28 Days,Unknown,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,62
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,1 Day,Attended,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,17
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,Attended,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Non-contractual chargeable work,2 to 7 Days,Attended,5
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,4
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinics,2 to 7 Days,Attended,2
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,15
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,Attended,8
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinics,8 to 14 Days,Attended,8
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,5
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,More than 28 Days,Attended,10
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,4
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Care Home Needs Assessment & Personalised Care and Support Planning,Same Day,Attended,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,Same Day,Attended,64
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Unplanned Clinical Activity,Same Day,Attended,64
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Unplanned Clinical Activity,1 Day,Attended,7
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Unplanned Clinical Activity,2 to 7 Days,Attended,5
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Clinical Triage,22 to 28 Days,Attended,2
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Unplanned Clinical Activity,More than 28 Days,Attended,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Clinical Triage,Same Day,Attended,228
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,5
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,15 to 21 Days,DNA,7
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,DNA,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,DNA,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,4
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,DNA,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,21
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,Same Day,DNA,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,General Consultation Routine,2 to 7 Days,DNA,8
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,Unknown,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Unknown,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,8
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Inconsistent Mapping,22 to 28 Days,Unknown,1
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Unknown,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Face-to-Face,Walk-in,More than 28 Days,Unknown,3
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Clinical Triage,2 to 7 Days,Unknown,2
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,4
+ab8c9d7a368b0771a9a9cb8a5b159df1,2026-10-01,A81031,GP,Telephone,Clinical Triage,Same Day,Unknown,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Acute,1 Day,Attended,25
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Clinical Triage,15 to 21 Days,Attended,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Attended,5
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,22
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,Attended,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Clinical Triage,2 to 7 Days,Attended,8
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,Attended,20
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Attended,76
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,Attended,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,Attended,13
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,7
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Clinical Triage,8 to 14 Days,Attended,7
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,5
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,Attended,31
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Non-contractual chargeable work,8 to 14 Days,Attended,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,More than 28 Days,Attended,4
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinics,More than 28 Days,Attended,99
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinical Procedure,Same Day,Attended,3
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Home Visit,Home Visit,15 to 21 Days,Attended,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Home Visit,Home Visit,Same Day,Attended,78
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,1 Day,Attended,6
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,Planned Clinics,1 Day,Attended,4
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,15 to 21 Days,Attended,87
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,95
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,Planned Clinics,More than 28 Days,Attended,6
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,Same Day,Attended,23
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Video Conference/Online,Clinical Triage,1 Day,Attended,43
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Video Conference/Online,Inconsistent Mapping,2 to 7 Days,Attended,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Video Conference/Online,Clinical Triage,8 to 14 Days,Attended,5
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Video Conference/Online,Clinical Triage,Same Day,Attended,1124
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,1 Day,DNA,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,DNA,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,DNA,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinics,15 to 21 Days,DNA,23
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Clinical Triage,2 to 7 Days,DNA,6
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,4
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,22 to 28 Days,DNA,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,General Consultation Routine,8 to 14 Days,DNA,4
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Home Visit,Home Visit,15 to 21 Days,DNA,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Home Visit,Home Visit,Same Day,DNA,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Non-contractual chargeable work,22 to 28 Days,Unknown,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Planned Clinics,22 to 28 Days,Unknown,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Face-to-Face,Clinical Triage,Unknown / Data Issue,Unknown,2
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,2 to 7 Days,Unknown,1
+1ff3f2a0fe6f1221fad7693b14d0d933,2026-10-01,A81032,GP,Telephone,General Consultation Routine,More than 28 Days,Unknown,7
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Routine,1 Day,Attended,30
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Routine,15 to 21 Days,Attended,22
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Non-contractual chargeable work,15 to 21 Days,Attended,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Non-contractual chargeable work,2 to 7 Days,Attended,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Planned Clinical Procedure,2 to 7 Days,Attended,13
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Planned Clinical Procedure,22 to 28 Days,Attended,13
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,8 to 14 Days,Attended,86
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Planned Clinical Procedure,8 to 14 Days,Attended,117
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Non-contractual chargeable work,Same Day,Attended,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Home Visit,Care Home Visit,2 to 7 Days,Attended,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Acute,1 Day,Attended,104
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Acute,2 to 7 Days,Attended,171
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Routine,2 to 7 Days,Attended,76
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Routine,22 to 28 Days,Attended,195
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Acute,8 to 14 Days,Attended,125
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Acute,Same Day,Attended,718
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Routine,Same Day,Attended,141
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Video Conference/Online,Unplanned Clinical Activity,1 Day,Attended,12
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Video Conference/Online,Clinical Triage,2 to 7 Days,Attended,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Video Conference/Online,Unplanned Clinical Activity,Same Day,Attended,1393
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,1 Day,DNA,3
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Planned Clinical Procedure,15 to 21 Days,DNA,2
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,2 to 7 Days,DNA,10
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,DNA,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,Planned Clinics,2 to 7 Days,DNA,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,22 to 28 Days,DNA,2
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,Same Day,DNA,12
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Routine,1 Day,DNA,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Routine,2 to 7 Days,DNA,2
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Telephone,General Consultation Acute,Same Day,DNA,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Acute,15 to 21 Days,Unknown,1
+80fd12b0e79132f296921e1fba41d08a,2026-10-01,A81034,GP,Face-to-Face,General Consultation Routine,2 to 7 Days,Unknown,2

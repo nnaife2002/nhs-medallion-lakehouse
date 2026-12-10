@@ -1,0 +1,37 @@
+appointment_month,region_name,icb_code,icb_name,total_appointments,attended_appointments,dna_appointments,unknown_status_appointments,same_day_appointments,dna_rate_pct,same_day_rate_pct
+2026-10-01,North West,QE1,NHS Lancashire and South Cumbria Integrated Care Board,1077247,938501,62814,75932,392816,5.83,36.46
+2026-10-01,North East and Yorkshire,QF7,NHS South Yorkshire Integrated Care Board,1034764,917750,46356,70658,416811,4.48,40.28
+2026-10-01,East of England,S1Y5D,NHS Central East Integrated Care Board,2194800,1954524,87702,152574,909466,4.0,41.44
+2026-10-01,London,Z9B2Z,NHS West and North London Integrated Care Board,2479163,2189976,136229,152958,1129728,5.49,45.57
+2026-10-01,London,QMF,NHS North East London Integrated Care Board,1249596,1073294,86910,89392,548577,6.96,43.9
+2026-10-01,South East,QKS,NHS Kent and Medway Integrated Care Board,1139206,966084,65031,108091,399500,5.71,35.07
+2026-10-01,South East,S0E4D,NHS Thames Valley Integrated Care Board,1387803,1201843,82671,103289,555493,5.96,40.03
+2026-10-01,South West,QOX,"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",712053,641705,29397,40951,242276,4.13,34.02
+2026-10-01,Midlands,QWU,NHS Coventry and Warwickshire Integrated Care Board,654415,569156,39477,45782,305915,6.03,46.75
+2026-10-01,Midlands,QHL,NHS Birmingham and Solihull Integrated Care Board,996871,874266,62043,60562,466823,6.22,46.83
+2026-10-01,North East and Yorkshire,QWO,NHS West Yorkshire Integrated Care Board,1817343,1649597,69843,97903,761563,3.84,41.91
+2026-10-01,Midlands,QNC,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,729827,628172,40708,60947,299679,5.58,41.06
+2026-10-01,East of England,T6Y0W,NHS Norfolk and Suffolk Integrated Care Board,1267264,1136225,43848,87191,449533,3.46,35.47
+2026-10-01,Midlands,QPM,NHS Northamptonshire Integrated Care Board,544774,492246,20319,32209,224285,3.73,41.17
+2026-10-01,South West,QR1,NHS Gloucestershire Integrated Care Board,495755,449826,17202,28727,174114,3.47,35.12
+2026-10-01,Midlands,QOC,"NHS Shropshire, Telford and Wrekin Integrated Care Board",335505,298659,15391,21455,139963,4.59,41.72
+2026-10-01,North East and Yorkshire,QOQ,NHS Humber and North Yorkshire Integrated Care Board,1242683,1127481,45726,69476,449343,3.68,36.16
+2026-10-01,Midlands,QJ2,NHS Derby and Derbyshire Integrated Care Board,740398,659670,29306,51422,249971,3.96,33.76
+2026-10-01,Midlands,QT1,NHS Nottingham and Nottinghamshire Integrated Care Board,845604,757252,35491,52861,346675,4.2,41.0
+2026-10-01,East of England,D7T5G,NHS Essex Integrated Care Board,1185294,1063454,46323,75517,475819,3.91,40.14
+2026-10-01,South East,S9B9J,NHS Surrey and Sussex Integrated Care Board,1966149,1728569,85245,152335,779185,4.34,39.63
+2026-10-01,London,QKK,NHS South East London Integrated Care Board,954527,811994,63528,79005,394760,6.66,41.36
+2026-10-01,London,QWE,NHS South West London Integrated Care Board,879876,767382,53431,59063,372059,6.07,42.29
+2026-10-01,South West,QVV,NHS Dorset Integrated Care Board,637488,574332,23381,39775,229408,3.67,35.99
+2026-10-01,South West,QSL,NHS Somerset Integrated Care Board,395610,348541,20967,26102,128274,5.3,32.42
+2026-10-01,North West,QYG,NHS Cheshire and Merseyside Integrated Care Board,1652855,1423336,90639,138880,709040,5.48,42.9
+2026-10-01,North West,QOP,NHS Greater Manchester Integrated Care Board,1753108,1513314,116256,123538,700064,6.63,39.93
+2026-10-01,North East and Yorkshire,QHM,NHS North East and North Cumbria Integrated Care Board,2151574,1932348,95707,123519,793700,4.45,36.89
+2026-10-01,Midlands,QK1,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",814797,715070,34922,64805,304827,4.29,37.41
+2026-10-01,Midlands,QJM,NHS Lincolnshire Integrated Care Board,624985,562130,23220,39635,232754,3.72,37.24
+2026-10-01,South East,QRL,NHS Hampshire and Isle of Wight Integrated Care Board,1359486,1167932,77763,113791,497242,5.72,36.58
+2026-10-01,South West,QUY,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",620917,527668,43055,50194,192020,6.93,30.93
+2026-10-01,South West,QT6,NHS Cornwall and the Isles of Scilly Integrated Care Board,477327,420652,19932,36743,176467,4.18,36.97
+2026-10-01,South West,QJK,NHS Devon Integrated Care Board,992950,897432,33810,61708,382799,3.41,38.55
+2026-10-01,Midlands,QGH,NHS Herefordshire and Worcestershire Integrated Care Board,586778,511629,29173,45976,221104,4.97,37.68
+2026-10-01,Midlands,QUA,NHS Black Country Integrated Care Board,870153,767314,44663,58176,410165,5.13,47.14

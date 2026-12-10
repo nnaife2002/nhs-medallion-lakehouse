@@ -1,0 +1,36 @@
+appointment_month,region_name,appt_mode,appointments,share_of_region_pct
+2026-10-01,East of England,Home Visit,43473,0.94
+2026-10-01,East of England,Video Conference/Online,475538,10.23
+2026-10-01,East of England,Face-to-Face,3126229,67.27
+2026-10-01,East of England,Telephone,831260,17.89
+2026-10-01,East of England,Unknown,170858,3.68
+2026-10-01,Midlands,Home Visit,106534,1.38
+2026-10-01,Midlands,Video Conference/Online,949886,12.27
+2026-10-01,Midlands,Telephone,1417594,18.31
+2026-10-01,Midlands,Unknown,190628,2.46
+2026-10-01,Midlands,Face-to-Face,5079465,65.59
+2026-10-01,South East,Face-to-Face,3671833,62.74
+2026-10-01,South East,Telephone,1410360,24.1
+2026-10-01,South East,Unknown,120511,2.06
+2026-10-01,South East,Home Visit,73019,1.25
+2026-10-01,South East,Video Conference/Online,576921,9.86
+2026-10-01,London,Home Visit,39146,0.7
+2026-10-01,London,Video Conference/Online,545922,9.81
+2026-10-01,London,Face-to-Face,3341410,60.06
+2026-10-01,London,Telephone,1532029,27.54
+2026-10-01,London,Unknown,104655,1.88
+2026-10-01,North West,Home Visit,97377,2.17
+2026-10-01,North West,Video Conference/Online,392895,8.76
+2026-10-01,North West,Face-to-Face,2991073,66.72
+2026-10-01,North West,Telephone,929593,20.73
+2026-10-01,North West,Unknown,72272,1.61
+2026-10-01,North East and Yorkshire,Face-to-Face,4202354,67.28
+2026-10-01,North East and Yorkshire,Telephone,1064640,17.04
+2026-10-01,North East and Yorkshire,Unknown,193526,3.1
+2026-10-01,North East and Yorkshire,Video Conference/Online,713172,11.42
+2026-10-01,North East and Yorkshire,Home Visit,72672,1.16
+2026-10-01,South West,Telephone,826741,19.08
+2026-10-01,South West,Unknown,108739,2.51
+2026-10-01,South West,Face-to-Face,2815037,64.98
+2026-10-01,South West,Video Conference/Online,533288,12.31
+2026-10-01,South West,Home Visit,48295,1.11

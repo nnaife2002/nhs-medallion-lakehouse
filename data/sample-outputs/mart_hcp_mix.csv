@@ -1,0 +1,22 @@
+appointment_month,region_name,hcp_type,appointments,share_of_region_pct
+2026-10-01,East of England,GP,1733924,37.31
+2026-10-01,East of England,Unknown,161507,3.48
+2026-10-01,East of England,Other Practice staff,2751927,59.21
+2026-10-01,South East,Other Practice staff,3243903,55.43
+2026-10-01,South East,Unknown,133006,2.27
+2026-10-01,South East,GP,2475735,42.3
+2026-10-01,North West,GP,1997494,44.55
+2026-10-01,North West,Unknown,75597,1.69
+2026-10-01,North West,Other Practice staff,2410119,53.76
+2026-10-01,North East and Yorkshire,Other Practice staff,3741889,59.91
+2026-10-01,North East and Yorkshire,Unknown,192975,3.09
+2026-10-01,North East and Yorkshire,GP,2311500,37.01
+2026-10-01,South West,Unknown,122713,2.83
+2026-10-01,South West,Other Practice staff,2609272,60.23
+2026-10-01,South West,GP,1600115,36.94
+2026-10-01,Midlands,GP,3195843,41.27
+2026-10-01,Midlands,Other Practice staff,4341173,56.06
+2026-10-01,Midlands,Unknown,207091,2.67
+2026-10-01,London,GP,2823664,50.76
+2026-10-01,London,Unknown,72041,1.29
+2026-10-01,London,Other Practice staff,2667457,47.95
