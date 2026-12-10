@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Delta Lake jars (downloaded locally; see scripts/fetch_delta_jars.py)
+.delta-jars/
+
+# Data — raw files are downloaded, not committed (see scripts/download_data.py)
+data/raw/
+data/warehouse/
+data/exports/
+dbt/gold.duckdb
+dbt/gold.duckdb.wal
+dbt/logs/
+dbt/target/
+.spark-tmp/
+
+# dbt
+dbt/dbt_packages/
+dbt/.user.yml
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp

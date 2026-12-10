@@ -1,0 +1,7 @@
+# Runtime dependencies (pinned). Python 3.12, Java 17 (for Spark).
+pyspark==3.5.3
+delta-spark==3.2.0
+dbt-core==1.12.8
+dbt-duckdb==1.9.1
+duckdb==2.0.1
+pytest==8.3.4
