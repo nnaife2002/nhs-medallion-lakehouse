@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: silver
+    description: >
+      Silver-layer exports produced by the Spark pipeline
+      (data/exports/*.parquet). Local runs read Parquet; on Databricks the
+      same source names map to the silver Delta tables in Unity Catalog.
+      The export directory is the `exports_path` dbt variable (default
+      ../data/exports, relative to the dbt/ directory); the pipeline
+      passes the absolute path when it runs dbt.
+    tables:
+      - name: appointments
+        description: Cleaned, deduplicated GP appointment counts (one row per practice / month / HCP type / mode / category / time band / status).
+        meta:
+          external_location: "{{ var('exports_path', '../data/exports') }}/silver_appointments.parquet"
+      - name: practices
+        description: Practice -> PCN -> sub-ICB -> ICB -> region mapping (one row per practice).
+        meta:
+          external_location: "{{ var('exports_path', '../data/exports') }}/mapping.parquet"
